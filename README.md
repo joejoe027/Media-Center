@@ -37,16 +37,6 @@ https://github.com/user-attachments/assets/c69407be-2c1f-4c41-809d-ba30c4b6ccc4
 
 </div>
 
-## Tests
-
-The 2048 game logic can be tested on a PC with gcc, without the board:
-
-```
-sh test/run.sh
-```
-
-It covers sliding, merging, new tiles and game over. The other applications were checked on the board.
-
 ## Known limitation
 
 The audio player does not return to the menu. After shutting the audio down, `Audio_Run()` reaches a `while(1);` loop, so the board has to be reset.
@@ -55,7 +45,6 @@ The audio player does not return to the menu. After shutting the audio down, `Au
 
 ```
 src/     Source files and the Keil project
-test/    PC tests for the 2048 logic
 docs/    Report, images and demo video
 ```
 
