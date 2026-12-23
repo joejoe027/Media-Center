@@ -2,7 +2,7 @@
 
 A media center written in C for the Keil MCB1700 board (ARM Cortex-M3). One joystick menu launches four applications on the 320 × 240 LCD: a photo gallery, a USB audio player, 2048 and a vertical shooter.
 
-https://github.com/user-attachments/assets/c69407be-2c1f-4c41-809d-ba30c4b6ccc4
+https://github.com/user-attachments/assets/3bb31b7d-4b97-49f1-beee-46b54e2fe0a8
 
 ## Highlights
 
